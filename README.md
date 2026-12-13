@@ -64,6 +64,9 @@ I made this project to understand how command-line interfaces work and to improv
 
 ![TermiX Screenshot](https://raw.githubusercontent.com/Keya645/Mini-Terminal/main/Screenshot%202026-12-14%20000114.png)
 
+## Live
+[https://mini-terminal-gkwr.onrender.com/](https://mini-terminal-gkwr.onrender.com/)
+
 ## Future Improvements
 
 I am planning to add more features in future versions, such as:
